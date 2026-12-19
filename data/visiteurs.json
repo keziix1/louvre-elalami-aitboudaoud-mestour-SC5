@@ -1,0 +1,37 @@
+[
+    {
+        "code": "V01",
+        "nom": "Arsène Lupin",
+        "role": "collectionneur"
+    },
+    {
+        "code": "V02",
+        "nom": "Fantômas",
+        "role": "mécène"
+    },
+    {
+        "code": "V03",
+        "nom": "Sherlock Holmes",
+        "role": "consultant"
+    },
+    {
+        "code": "V04",
+        "nom": "Lara Croft",
+        "role": "archéologue"
+    },
+    {
+        "code": "V05",
+        "nom": "Rocambole",
+        "role": "historien"
+    },
+    {
+        "code": "V06",
+        "nom": "Carmen Sandiego",
+        "role": "visiteuse"
+    },
+    {
+        "code": "V07",
+        "nom": "Tintin",
+        "role": "journaliste"
+    }
+]

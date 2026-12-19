@@ -1,0 +1,90 @@
+[
+    {
+        "id": "E01",
+        "question": "Code à trois chiffres : 1 centaine, 5 dizaines et 4 unités.",
+        "reponse": "154"
+    },
+    {
+        "id": "E02",
+        "question": "Quel mot revient le plus souvent ?",
+        "texte": "réserves, galerie, réserves, entrée, réserves, galerie, réserves",
+        "reponse": "réserves"
+    },
+    {
+        "id": "E03",
+        "versions": {
+            "mise_en_scene": {
+                "question": "La caméra montre une entrée, mais la poussière est intacte. Quelle explication ?",
+                "choix": [
+                    "A. Une manipulation ou un accès préparé explique les faits.",
+                    "B. Les bijoux se sont déplacés seuls.",
+                    "C. Tous les visiteurs sont coupables."
+                ],
+                "reponse": "A"
+            },
+            "voleur_unique": {
+                "question": "La galerie a été ouverte pendant la coupure de l'alarme. Quelle hypothèse ?",
+                "choix": [
+                    "A. Une manipulation ou un accès préparé explique les faits.",
+                    "B. Les bijoux se sont déplacés seuls.",
+                    "C. Tous les visiteurs sont coupables."
+                ],
+                "reponse": "A"
+            },
+            "voleur_complice": {
+                "question": "L'alarme a été neutralisée avec un code de maintenance. Quelle hypothèse ?",
+                "choix": [
+                    "A. Une manipulation ou un accès préparé explique les faits.",
+                    "B. Les bijoux se sont déplacés seuls.",
+                    "C. Tous les visiteurs sont coupables."
+                ],
+                "reponse": "A"
+            }
+        }
+    },
+    {
+        "id": "E04",
+        "ordre": [
+            "d",
+            "e",
+            "b",
+            "c",
+            "f",
+            "a"
+        ],
+        "evenements": [
+            {
+                "lettre": "a",
+                "texte": "L'alarme est réarmée."
+            },
+            {
+                "lettre": "b",
+                "texte": "La silhouette entre par la porte de service."
+            },
+            {
+                "lettre": "c",
+                "texte": "Les vitrines sont ouvertes."
+            },
+            {
+                "lettre": "d",
+                "texte": "L'enregistreur vidéo est coupé."
+            },
+            {
+                "lettre": "e",
+                "texte": "L'alarme est neutralisée."
+            },
+            {
+                "lettre": "f",
+                "texte": "La silhouette ressort avec une besace."
+            }
+        ],
+        "chronologie": [
+            "23 h 50 — Coupure vidéo.",
+            "23 h 52 — Alarme neutralisée.",
+            "23 h 54 — Entrée de la silhouette.",
+            "23 h 56 — Ouverture des vitrines.",
+            "23 h 58 — Sortie de la silhouette.",
+            "00 h 01 — Alarme réarmée."
+        ]
+    }
+]

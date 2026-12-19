@@ -1,0 +1,8 @@
+[19/12/2026 21:44:17] Début de l'enquête : Aymen
+[19/12/2026 21:44:23] Indice découvert : I01
+[19/12/2026 21:44:36] Salle des caméras ouverte avec le code.
+[19/12/2026 21:44:59] Indice découvert : I03
+[19/12/2026 21:45:13] Indice découvert : I04
+[19/12/2026 21:45:13] Mini-jeu mots-clés réussi.
+[19/12/2026 21:45:13] Indice découvert : I05
+[19/12/2026 21:45:13] Fin des interrogatoires : 0 personne(s) interrogée(s).

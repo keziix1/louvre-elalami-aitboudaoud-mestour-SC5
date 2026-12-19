@@ -1,0 +1,146 @@
+[
+    {
+        "code": "V01",
+        "nom": "Arsène Lupin",
+        "innocent": [
+            "Je n'ai rien remarqué d'inhabituel.",
+            "J'étais à mon poste."
+        ],
+        "coupable": [
+            "Je ne me souviens plus de l'heure exacte.",
+            "Je ne peux pas vous aider davantage."
+        ]
+    },
+    {
+        "code": "V02",
+        "nom": "Fantômas",
+        "innocent": [
+            "Je n'ai rien remarqué d'inhabituel.",
+            "J'étais à mon poste."
+        ],
+        "coupable": [
+            "Je ne me souviens plus de l'heure exacte.",
+            "Je ne peux pas vous aider davantage."
+        ]
+    },
+    {
+        "code": "V03",
+        "nom": "Sherlock Holmes",
+        "innocent": [
+            "Je n'ai rien remarqué d'inhabituel.",
+            "J'étais à mon poste."
+        ],
+        "coupable": [
+            "Je ne me souviens plus de l'heure exacte.",
+            "Je ne peux pas vous aider davantage."
+        ]
+    },
+    {
+        "code": "V04",
+        "nom": "Lara Croft",
+        "innocent": [
+            "Je n'ai rien remarqué d'inhabituel.",
+            "J'étais à mon poste."
+        ],
+        "coupable": [
+            "Je ne me souviens plus de l'heure exacte.",
+            "Je ne peux pas vous aider davantage."
+        ]
+    },
+    {
+        "code": "V05",
+        "nom": "Rocambole",
+        "innocent": [
+            "Je n'ai rien remarqué d'inhabituel.",
+            "J'étais à mon poste."
+        ],
+        "coupable": [
+            "Je ne me souviens plus de l'heure exacte.",
+            "Je ne peux pas vous aider davantage."
+        ]
+    },
+    {
+        "code": "V06",
+        "nom": "Carmen Sandiego",
+        "innocent": [
+            "Je n'ai rien remarqué d'inhabituel.",
+            "J'étais à mon poste."
+        ],
+        "coupable": [
+            "Je ne me souviens plus de l'heure exacte.",
+            "Je ne peux pas vous aider davantage."
+        ]
+    },
+    {
+        "code": "V07",
+        "nom": "Tintin",
+        "innocent": [
+            "Je n'ai rien remarqué d'inhabituel.",
+            "J'étais à mon poste."
+        ],
+        "coupable": [
+            "Je ne me souviens plus de l'heure exacte.",
+            "Je ne peux pas vous aider davantage."
+        ]
+    },
+    {
+        "code": "E01",
+        "nom": "Jeanne Moreau",
+        "innocent": [
+            "Je n'ai rien remarqué d'inhabituel.",
+            "J'étais à mon poste."
+        ],
+        "coupable": [
+            "Je ne me souviens plus de l'heure exacte.",
+            "Je ne peux pas vous aider davantage."
+        ]
+    },
+    {
+        "code": "E02",
+        "nom": "Victor Delatour",
+        "innocent": [
+            "Je n'ai rien remarqué d'inhabituel.",
+            "J'étais à mon poste."
+        ],
+        "coupable": [
+            "Je ne me souviens plus de l'heure exacte.",
+            "Je ne peux pas vous aider davantage."
+        ]
+    },
+    {
+        "code": "E03",
+        "nom": "Émile Garnier",
+        "innocent": [
+            "Je n'ai rien remarqué d'inhabituel.",
+            "J'étais à mon poste."
+        ],
+        "coupable": [
+            "Je ne me souviens plus de l'heure exacte.",
+            "Je ne peux pas vous aider davantage."
+        ]
+    },
+    {
+        "code": "E04",
+        "nom": "Claire Dubois",
+        "innocent": [
+            "Je n'ai rien remarqué d'inhabituel.",
+            "J'étais à mon poste."
+        ],
+        "coupable": [
+            "Je ne me souviens plus de l'heure exacte.",
+            "Je ne peux pas vous aider davantage."
+        ]
+    },
+    {
+        "code": "E05",
+        "nom": "Paul Mercier",
+        "innocent": [
+            "Je n'ai rien remarqué d'inhabituel.",
+            "J'étais à mon poste."
+        ],
+        "coupable": [
+            "Je ne me souviens plus de l'heure exacte.",
+            "Je ne peux pas vous aider davantage."
+        ]
+    }
+]

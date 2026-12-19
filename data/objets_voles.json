@@ -1,0 +1,26 @@
+[
+    {
+        "id": "O001",
+        "nom": "Collier de la Reine",
+        "valeur_estimee": 8500000,
+        "vitrine": "V12"
+    },
+    {
+        "id": "O002",
+        "nom": "Diadème impérial",
+        "valeur_estimee": 6200000,
+        "vitrine": "V14"
+    },
+    {
+        "id": "O003",
+        "nom": "Broche des Bourbon",
+        "valeur_estimee": 3100000,
+        "vitrine": "V16"
+    },
+    {
+        "id": "O004",
+        "nom": "Bracelet de l'Impératrice",
+        "valeur_estimee": 2800000,
+        "vitrine": "V18"
+    }
+]

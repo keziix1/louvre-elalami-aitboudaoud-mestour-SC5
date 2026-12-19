@@ -1,0 +1,36 @@
+{
+    "detective": {
+        "nom": "Aymen",
+        "chapitre": 3,
+        "score": 10,
+        "suspects_identifies": [],
+        "indices_trouves": [
+            "I01"
+        ]
+    },
+    "contexte": {
+        "interroges": []
+    },
+    "verite": {
+        "coupable_principal": "V02",
+        "complice": "E01",
+        "type_affaire": "voleur_complice",
+        "innocente": null,
+        "vol_au_depart": 20600000,
+        "scores_de_base": {
+            "V01": 18,
+            "V02": 30,
+            "V03": 29,
+            "V04": 5,
+            "V05": 26,
+            "V06": 11,
+            "V07": 16,
+            "E01": 13,
+            "E02": 27,
+            "E03": 23,
+            "E04": 16,
+            "E05": 17
+        }
+    },
+    "sauvegarde_le": "19/12/2026 21:44:41"
+}

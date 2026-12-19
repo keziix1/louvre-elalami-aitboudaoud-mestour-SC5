@@ -1,0 +1,27 @@
+[
+    {
+        "code": "E01",
+        "nom": "Jeanne Moreau",
+        "role": "conservatrice"
+    },
+    {
+        "code": "E02",
+        "nom": "Victor Delatour",
+        "role": "sécurité"
+    },
+    {
+        "code": "E03",
+        "nom": "Émile Garnier",
+        "role": "technicien"
+    },
+    {
+        "code": "E04",
+        "nom": "Claire Dubois",
+        "role": "réserves"
+    },
+    {
+        "code": "E05",
+        "nom": "Paul Mercier",
+        "role": "surveillance"
+    }
+]
