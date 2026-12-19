@@ -106,11 +106,15 @@ Difficultés rencontrées : gestion des saisies invalides dans le mini-jeu des i
 
 | Test | Résultat attendu | Résultat obtenu |
 |---|---|---|
-| Nom vide | nouvelle demande de saisie | À COMPLÉTER |
-| Interroger deux fois la même personne | +5 points une seule fois | À COMPLÉTER |
-| Code inconnu au chapitre 3 | message d'erreur | À COMPLÉTER |
-| Quitter après le chapitre 2 puis relancer | reprise du même scénario | À COMPLÉTER |
-| Parcours complet pour chaque type d'affaire | verdict cohérent | À COMPLÉTER |
-| Les quatre dénouements | score +60 / +30 / +10 / +5 | À COMPLÉTER |
+| Nom du détective vide ou composé d'espaces | nouvelle demande de saisie | Message « Le nom ne peut pas être vide », saisie redemandée : OK |
+| Interroger deux fois V01, puis E02 | +5 points par personne, une seule fois ; V01 une seule fois dans les suspects ; E02 absent des suspects | Score 10, suspects `["V01"]`, interrogés `["V01", "E02"]` : OK |
+| Code inconnu et commande `aide` au chapitre 3 | message d'erreur, puis rappel de la liste | « Code inconnu », liste des visiteurs et employés affichée : OK |
+| Fin du chapitre 3 (`suite`) avec mots-clés réussis | indices I03, I04 puis I05 ajoutés | `["I03", "I04", "I05"]` : OK |
+| Quitter après le chapitre 3, relancer et reprendre (`o`) | même scénario, nom et état de la sauvegarde restaurés | Sauvegarde au chapitre 4, reprise avec le même type d'affaire et le nom d'origine : OK |
+| Parcours complet sur 40 parties aléatoires | les quatre types d'affaire apparaissent, aucun plantage, pas de doublon d'indice | Les quatre types obtenus, aucune erreur : OK |
+| Dénouement affaire résolue | +60 | Coupable et complice corrects : 60 ; faux vol sans accusation : 60 : OK |
+| Dénouement coupable trouvé, complice manquant | +30 | 30 : OK |
+| Dénouement erreur judiciaire | +10 | Mauvais coupable : 10 ; accusation dans un faux vol : 10 ; complice accusé à tort : 10 : OK |
+| Dénouement affaire non résolue | +5 | Aucun accusé alors qu'un coupable existe : 5 : OK |
 
 Captures d'écran : À AJOUTER
