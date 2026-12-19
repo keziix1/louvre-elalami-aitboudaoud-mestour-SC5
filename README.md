@@ -116,5 +116,3 @@ Difficultés rencontrées : gestion des saisies invalides dans le mini-jeu des i
 | Dénouement coupable trouvé, complice manquant | +30 | 30 : OK |
 | Dénouement erreur judiciaire | +10 | Mauvais coupable : 10 ; accusation dans un faux vol : 10 ; complice accusé à tort : 10 : OK |
 | Dénouement affaire non résolue | +5 | Aucun accusé alors qu'un coupable existe : 5 : OK |
-
-Captures d'écran : À AJOUTER
